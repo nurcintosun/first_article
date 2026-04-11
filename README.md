@@ -1,3 +1,2 @@
 #FirstArtcile
-İlk GitHub projem. 
-Github öğreniyorum.
+System.out.println("Hello GitHub!!!");
